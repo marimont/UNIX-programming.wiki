@@ -38,10 +38,13 @@ In this case, the thread prints a string such as: ”student 2 going back to off
 The office service after special processing is faster: it lasts only 1 second.<br><br>
 
 When served again by the previous office, the student prints a string such as:<br><br>
-”student 2 completed at office 1”
-In any case, a student thread finally prints a string such as:
-”student 3 terminated after service at office 0”, then it exits.
-When the last student has been served, all threads must terminate.
+”student 2 completed at office 1”<br><br>
+
+In any case, a student thread finally prints a string such as:<br><br>
+
+”student 3 terminated after service at office 0”, then it exits.<br><br>
+
+When the last student has been served, all threads must terminate.<br><br>
 Hints:
 - Use send and receive for inter-thread communication on shared buffers
 - Use a condition to check if messages are present in the shared normal queue, or in the urgent
